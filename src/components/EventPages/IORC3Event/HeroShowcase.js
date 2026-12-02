@@ -135,7 +135,7 @@ export default function HeroShowcase() {
 
             <div className="iorc-showcase__status">
               <span className="iorc-showcase__status-dot" />
-              Registration opens soon
+              Registration open
             </div>
 
             <a
@@ -144,7 +144,7 @@ export default function HeroShowcase() {
             >
               <span>
                 CALL FOR PAPERS
-                <small>Closes 30 Nov 2026</small>
+                <small>Closes 15 Dec 2026</small>
               </span>
 
               <b>↗</b>

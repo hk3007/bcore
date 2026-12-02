@@ -18,20 +18,8 @@ const API_KEY = 'AIzaSyBKQ7QWwRZYE9Z9GTd9oHgTynpR8P1Q0bw';
 const EVENTS = [
     {
         name: '2nd International Olympic Research Conference',
-        id: '11MuuA8-PEzxcDh-fSN_DJRuP7uQfkYM9',
+        id: '1JLMu9dvg0EqAzUKzVV4kG2Fpzwd_w6MR',
         date: '27 - 30 January 2026',
-        photos: [
-            '1jNs7mAwPvpNhFi_voWjRZM14TK6fJERa',
-            '14tI0jx6X3CJZJ9IvF9Co_N2xABH3s7Yg',
-            '12gZtbJ5AtT5v9wppu4CSwCMFkvcxwzQ-',
-            '16pRYJY1d-Pyl7sVAmNsgwr8uaACnbIoA',
-            '15b4DtiW0KBreLNuZ4PpBOMezRbLTNk1b',
-            '1v6ALS1-7FhE8zmRPD04XPO5NzmtTbf5_',
-            '1XwaFUE0fdnOVCDJFuf4SsbtuhD6UwtAP',
-            '14QtPqXDek3tmm2hGXfLG59MX9SKIzFVr',
-            '1I_RNB9nGeOdzEEOF09LDYut_KHOsC9aM',
-            '1gEglIBOGpiEs7dVJ11jEKEAzuNkCoPuH',
-        ],
     },
     {
         name: 'BCORE Night Run',

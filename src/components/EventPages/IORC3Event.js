@@ -67,6 +67,10 @@ function Header() {
             A Value-Driven Olympic Ecosystem
           </p>
 
+          <p className="irc-hero-deadline">
+            Call for papers extended to <strong>15 December 2026</strong>
+          </p>
+
           {/* Event information */}
           <div className="irc-hero-bottom">
 

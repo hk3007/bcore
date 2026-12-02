@@ -18,7 +18,6 @@ import legacy2 from "../pages/Slider/LEGACY 2.png"
 import IORC3 from "../pages/Slider/IORC 3 BROCHURE_Web.jpg"
 import SafeSport from "../pages/Slider/Bcore_ATHLETE SAFEGUARDING_Web.jpg"
 
-import spesResearchMethodology from "../pages/Slider/SPES_Research Methodology_09.10.2026 (2) (1).jpg.jpeg"
 import charilaos from "../pages/Slider/CHARILAOS.png"
 import groupPhoto from "../pages/Slider/GROUP PHOTO.png"
 import mou from "../pages/Slider/MOU.png"
@@ -29,7 +28,6 @@ import specialGuest from "../pages/Slider/SPECIAL GUEST.png"
 
 const ImageCarousel = () => {
   const images = [
-    { src: spesResearchMethodology, alt: "SPES Research Methodology" },
     { src: specialGuest, alt: "Special Guest" },
     { src: speakers, alt: "Speakers" },
     { src: olympicInteraction, alt: "Olympic Interaction" },

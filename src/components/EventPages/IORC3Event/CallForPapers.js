@@ -7,7 +7,7 @@ const timeline = [
   {
     number: "01",
     title: "Abstract Submission Deadline",
-    date: "30 November 2026",
+    date: "15 December 2026",
   },
   {
     number: "02",

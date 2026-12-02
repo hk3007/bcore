@@ -65,6 +65,16 @@ const PUB_DATA = [
     authors: "",
     venue: "Rashtriya Raksha University, Gandhinagar, India",
     link: "https://drive.google.com/file/d/1L77hUm44XiBxYLA6VTR1XVN0Tnd6IwST/view?usp=sharing"
+  },
+  {
+    id: 7,
+    date: "2026-10-22", // Used for sorting
+    displayDate: "22 Oct 2026", // User-friendly format
+    type: "Book",
+    title: "Olympic Intersections The Games at the Crossroads of Global Research",
+    authors: "Wolfgang Maennig, Bimal N. Patel, Gaurav Singh Kushwah, Utsav Chaware",
+    venue: "",
+    link: "https://www.routledge.com/Olympic-Intersections-The-Games-at-the-Crossroads-of-Global-Research/Maennig-Patel-Kushwah-Chaware/p/book/9781041435082"
   }
 ];
 

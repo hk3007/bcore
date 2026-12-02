@@ -6,6 +6,7 @@ import HeroShowcase from "./IORC3Event/HeroShowcase";
 import VisionObjectives from "./IORC3Event/VisionObjectives";
 import WhySafeSport from "./IORC3Event/WhySafeSport";
 import ConferenceStructure from "./IORC3Event/ConferenceStructure";
+import ScientificCommittee from "./IORC3Event/ScientificCommittee";
 import SummitAndFeatures from "./IORC3Event/SummitAndFeatures";
 import WhoShouldAttend from "./IORC3Event/WhoShouldAttend";
 import RegistrationTable from "./IORC3Event/RegistrationTable";
@@ -21,7 +22,7 @@ import StepsToRegister from "../eventsdetails/StepsToRegister";
 const callForAbstract = {
     text: `BCORE cordially invites abstracts for presentation at its International Olympic Research Conference at Rashtriya Raksha University. Submissions addressing hosting and organizing, Olympic education, sustainable development, and technological innovation are particularly welcomed. Early career researchers are encouraged to participate.`,
     submissionEmail: "olyresearchacademy.submissions@rru.ac.in",
-    deadline: "30th November 2026",
+    deadline: "15th December 2026",
 };
 
 const abstractGuidelines = {
@@ -122,11 +123,19 @@ export default function IORC3EventTabs() {
             component: <ConferenceStructure />,
         },
         {
+            id: "committee",
+            label: "Scientific Committee",
+            shortLabel: "Scientific Committee",
+            icon: "✦",
+            number: "05",
+            component: <ScientificCommittee />,
+        },
+        {
             id: "features",
             label: "Summit & Features",
             shortLabel: "Summit & Features",
             icon: "✧",
-            number: "05",
+            number: "06",
             component: <SummitAndFeatures />,
         },
         {
@@ -134,7 +143,7 @@ export default function IORC3EventTabs() {
             label: "Call For Abstract",
             shortLabel: "Call For Abstract",
             icon: "◇",
-            number: "06",
+            number: "07",
             component: <CallForAbstract callForAbstract={callForAbstract} />,
         },
         {
@@ -142,7 +151,7 @@ export default function IORC3EventTabs() {
             label: "Call For Papers",
             shortLabel: "Call For Papers",
             icon: "📄",
-            number: "07",
+            number: "08",
             component: <CallForPapers />,
         },
         {
@@ -150,7 +159,7 @@ export default function IORC3EventTabs() {
             label: "Guidelines",
             shortLabel: "Guidelines",
             icon: "▲",
-            number: "08",
+            number: "09",
             component: <AbstractGuidelines event={{ abstractGuidelines }} />,
         },
         {
@@ -158,7 +167,7 @@ export default function IORC3EventTabs() {
             label: "Registration Steps",
             shortLabel: "Registration",
             icon: "▼",
-            number: "09",
+            number: "10",
             component: <StepsToRegister steps={steps} />,
         },
         {
@@ -166,7 +175,7 @@ export default function IORC3EventTabs() {
             label: "Expected Outcomes",
             shortLabel: "Outcomes",
             icon: "▶",
-            number: "10",
+            number: "11",
             component: <ExpectedOutcomes />,
         },
         {
@@ -174,7 +183,7 @@ export default function IORC3EventTabs() {
             label: "Who Should Attend",
             shortLabel: "Who Should Attend",
             icon: "◄",
-            number: "11",
+            number: "12",
             component: <WhoShouldAttend />,
         },
         {
@@ -182,7 +191,7 @@ export default function IORC3EventTabs() {
             label: "REGISTRATION DETAILS",
             shortLabel: "REGISTRATION DETAILS",
             icon: "◉",
-            number: "12",
+            number: "13",
             component: <RegistrationTable />,
         },
         {
@@ -190,7 +199,7 @@ export default function IORC3EventTabs() {
             label: "Venue",
             shortLabel: "Venue",
             icon: "◎",
-            number: "13",
+            number: "14",
             component: <VenueSection />,
         },
         {
@@ -198,7 +207,7 @@ export default function IORC3EventTabs() {
             label: "Contact Us",
             shortLabel: "Contact Us",
             icon: "✉",
-            number: "14",
+            number: "15",
             component: <ContactDetails />,
         },
     ];
