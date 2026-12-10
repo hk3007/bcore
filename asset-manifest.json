@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.e369c356.css",
-    "main.js": "./static/js/main.994751a9.js",
+    "main.js": "./static/js/main.7f462ab1.js",
     "static/js/453.b2889c0a.chunk.js": "./static/js/453.b2889c0a.chunk.js",
     "static/media/Schedule.pdf": "./static/media/Schedule.fe24e7c8bed3b5a5fc2d.pdf",
     "static/media/Tonmoy Paul.png": "./static/media/Tonmoy Paul.d5190f82efd9011a35b7.png",
@@ -9,10 +9,12 @@
     "static/media/Broucher.pdf": "./static/media/Broucher.ec41f6132fa75fd7b23b.pdf",
     "static/media/RRU 5th Convocation.mp4": "./static/media/RRU 5th Convocation.27a5055427abfc419577.mp4",
     "static/media/Safe Sport.mp4": "./static/media/Safe Sport.81a796bdf7eba3a59b4f.mp4",
+    "static/media/RANJIT BAJAJ SLIDER.png": "./static/media/RANJIT BAJAJ SLIDER.1e9c14a20fbd4fe84523.png",
+    "static/media/GAGAN NARANG.png": "./static/media/GAGAN NARANG.9166776a1a5df7be7e16.png",
+    "static/media/AJAY PATEL.png": "./static/media/AJAY PATEL.d7caf860a9f60c635163.png",
     "static/media/Abstract Book IORC1.pdf": "./static/media/Abstract Book IORC1.22c0f76f4d315040aaa8.pdf",
     "static/media/GROUP PHOTO.png": "./static/media/GROUP PHOTO.e013ecb629c99b2e77fb.png",
     "static/media/CHARILAOS.png": "./static/media/CHARILAOS.0990c711635796c2225c.png",
-    "static/media/SPECIAL GUEST.png": "./static/media/SPECIAL GUEST.e2cc1cff90bafa6b1999.png",
     "static/media/SPEAKERS.png": "./static/media/SPEAKERS.ee8df0835d8b72d3844e.png",
     "static/media/MOU.png": "./static/media/MOU.ab13b133e1ae02d4bfd4.png",
     "static/media/OLYMPIC INTERACTION.png": "./static/media/OLYMPIC INTERACTION.92cd228fa5fe05b38a4f.png",
@@ -68,11 +70,11 @@
     "static/media/Hyperlab Logo.png": "./static/media/Hyperlab Logo.8d5422f5aa5d84bc6221.png",
     "index.html": "./index.html",
     "main.e369c356.css.map": "./static/css/main.e369c356.css.map",
-    "main.994751a9.js.map": "./static/js/main.994751a9.js.map",
+    "main.7f462ab1.js.map": "./static/js/main.7f462ab1.js.map",
     "453.b2889c0a.chunk.js.map": "./static/js/453.b2889c0a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e369c356.css",
-    "static/js/main.994751a9.js"
+    "static/js/main.7f462ab1.js"
   ]
 }
